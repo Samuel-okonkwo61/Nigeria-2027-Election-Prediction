@@ -62,6 +62,18 @@ These battleground states are likely to play a decisive role in determining the 
 
 While candidates may continue to maintain strong support within their traditional regional bases, the 2027 presidential election will likely be determined by performance in highly competitive states, particularly within the North Central region, the South-South region, and major urban political centers such as Lagos.
 
+
+Election Motivation Analysis
+
+2023 Election Motivating Factors
+
+The 2023 Nigerian presidential election was largely influenced by regional political alignment, youth mobilization, and opposition fragmentation. Voting patterns showed strong regional dominance, with each major candidate performing strongly within specific geopolitical zones.
+
+In the South East, youth-driven political engagement contributed to a significant rise in support for the Labour Party. Meanwhile, the South West and parts of the North reflected more traditional voting patterns shaped by established party structures and political influence. Additionally, the presence of multiple strong opposition candidates led to vote splitting, which significantly affected the final election outcome.
+
+Possible Motivating Factors for the 2027 Election
+
+The 2027 election is likely to be shaped by swing-state competition, shifting voter alignment, and political alliances. States with narrow victory margins in 2023 may become decisive battlegrounds, where small changes in voter turnout or campaign strategy could determine the final outcome.
 ________________________________________
 Dashboard Features
 •	2023 election results overview
