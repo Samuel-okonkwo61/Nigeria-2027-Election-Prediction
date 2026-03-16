@@ -6,6 +6,8 @@ Nigeria 2027 Presidential Election Prediction (Power BI)
 Overview
 This project analyzes the 2023 Nigerian presidential election results to identify voting patterns and simulate potential outcomes for the 2027 election. Using Power BI, the analysis explores regional voting behavior, electoral competitiveness, and political realignment across Nigerian states and geopolitical zones.
 An interactive scenario-based swing model was developed to simulate how shifts in voter support could influence future election results.
+<img width="789" height="463" alt="2027 Election page 1" src="https://github.com/user-attachments/assets/fdf3cb4b-45ec-4020-bd5e-416dd7ba2d30" />
+
 ________________________________________
 Problem
 Understanding how regional voting blocs, swing states, and voter behavior influence national elections is complex. This project uses historical election data to answer:
@@ -36,6 +38,10 @@ Tools
 •	Data Modeling
 •	Interactive Data Visualization
 ________________________________________
+<img width="799" height="459" alt="2027 Election page 2" src="https://github.com/user-attachments/assets/0cf63cb4-bda3-44ed-8881-773526828d13" />
+<img width="793" height="461" alt="2027 Election page 4" src="https://github.com/user-attachments/assets/d77e6443-136f-44cd-a556-f57193bddd55" />
+
+
 Key Insights
 •	Regional voting patterns strongly influence national election outcomes.
 •	North Central states show the highest electoral competitiveness, making them potential swing regions.
